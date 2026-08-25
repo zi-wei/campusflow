@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.CampusFlow" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/campus_primary</item>
+        <item name="android:windowBackground">@color/campus_background</item>
+        <item name="android:statusBarColor">@color/campus_background</item>
+        <item name="android:navigationBarColor">@color/campus_navigation</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
